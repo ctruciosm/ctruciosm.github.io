@@ -8,6 +8,14 @@ output:
 <ol reversed>
 
 
+
+<li>  [Daily Volatility Forecasting with Off-the-Shelf Models: A Comparative Study Under Stress](documentos/ctrucios_SINAPE2026.pdf).  Oral presentation at *26º Simpósio Nacional de Probabilidade e Estatística (SINAPE2026)*. September 13--18, 2026. Gramdo, Brazil. ![](./flag-icon-css-master/flags/4x3/br.svg){ width=2.5% }  </li>
+
+<li>  Forecasting Financial Risk in High-Dimensional Time Series: The General Dynamic Factor Approach]{Forecasting Financial Risk in High-Dimensional Time Series: The General Dynamic Factor Approach.  Oral presentation at *VI Encuentro de Matemáticas y Estadística aplicadas a las Ciencias Sociales y Económicas*. August 25--27, 2026. Bogota, Colombia. ![](./flag-icon-css-master/flags/4x3/co.svg){ width=2.5% }  </li>
+
+<li>  Forecasting Financial Risk in High-Dimensional Time Series: The General Dynamic Factor Approach]{Forecasting Financial Risk in High-Dimensional Time Series: The General Dynamic Factor Approach.  Oral presentation at *II Congreso Internacional de Estadística y Ciencia de Datos*. June 15--18, 2026. Lima, Perú. ![](./flag-icon-css-master/flags/4x3/pe.svg){ width=2.5% }  </li>
+
+
 <li>  [Forecasting Financial Risk in High-Dimensional Time Series: The General Dynamic Factor Approach](documentos/ctrucios_WPSM2026.pdf).  Oral presentation at *XI Workshop on Probabilistic and Statistical Methods (WPSM2026)*. February 25--27, 2026. São Carlos, Brazil. ![](./flag-icon-css-master/flags/4x3/br.svg){ width=2.5% }  </li>
 
 
