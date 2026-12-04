@@ -8,7 +8,7 @@ output:
 <ol reversed>
 
 
-<li>  [Can Deep Learnibng Improve HAR-Based Volatility Forecasting? A Hybrid Approach](documentos/ctrucios_ITAM2026.pdf).  Academic Semminar at *ITAM*. December 4, 2026. Ciudad de Méxioco, México. ![](./flag-icon-css-master/flags/4x3/mx.svg){ width=2.5% }  </li>
+<li>  [Can Deep Learnibng Improve HAR-Based Volatility Forecasting? A Hybrid Approach](documentos/ctrucios_ITAM2026.pdf).  Academic Seminar at *ITAM*. December 4, 2026. Ciudad de Méxioco, México. ![](./flag-icon-css-master/flags/4x3/mx.svg){ width=2.5% }  </li>
 
 
 <li>  [Daily Volatility Forecasting with Off-the-Shelf Models: A Comparative Study Under Stress](documentos/ctrucios_SINAPE2026.pdf).  Oral presentation at *26º Simpósio Nacional de Probabilidade e Estatística (SINAPE2026)*. September 13--18, 2026. Gramdo, Brazil. ![](./flag-icon-css-master/flags/4x3/br.svg){ width=2.5% }  </li>
